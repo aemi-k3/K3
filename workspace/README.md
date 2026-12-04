@@ -26,5 +26,13 @@ For instance, via [Neti Neti](https://en.wikipedia.org/wiki/Neti_neti) principle
 
 ![Neti-Neti](what-is/neti-neti.jpg)
 
+### Gnosis
+
+Once all that remains is *your* Self undressed to the essence and operational basis — where everything can click in place and just be what it technically is — then the compound of "seeing/experiencing what is there to see and know without disturbing the image with personal reading" is what some may call `gnosis`:
+
+![Gnosis](what-is/gnosis/gnosis.png)
+
+<p align="center"><em>Gnosis: seeing the Nature of Things as it is, knowing that many may have seen it before you, or together with you, and without letting their seeing become your seeing.</em></p>
+
 ---
 `@[🧑‍💻]` — Thumbnail: "I as/at the ｢view｣ of Self as Workspace"
