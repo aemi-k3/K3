@@ -14,7 +14,7 @@
 
   > 🖼️ That is rooted in the sense of ontological and operational environment behind it all.
 
-Being normally a form of its embodiment — 😐 Atman is Brahman — unless one chooses to sway from that fundamental rationale.
+Being normally a form of its embodiment — 😐 Atman (I, here) is Brahman (Self, everywhere) — unless one chooses to sway from that fundamental rationale.
 
 ## What Is...?
 
