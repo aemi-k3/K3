@@ -16,5 +16,15 @@
 
 Being normally a form of its embodiment — 😐 Atman is Brahman — unless one chooses to sway from that fundamental rationale.
 
+## What Is...?
+
+How can one find the answer to that question, possibly like this:
+
+> If Atman is Brahman, then everything that is not deep, direct knowledge is a form of overlay and override — something layered over the basis — which could be undressed.
+
+For instance, via [Neti Neti](https://en.wikipedia.org/wiki/Neti_neti) principle:
+
+![Neti-Neti](what-is/neti-neti.jpg)
+
 ---
 `@[🧑‍💻]` — Thumbnail: "I as/at the ｢view｣ of Self as Workspace"
