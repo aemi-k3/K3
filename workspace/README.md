@@ -35,7 +35,7 @@ Once all that remains is *your* Self undressed to the essence and operational ba
 
 ### Detail and Sequence
 
-Once gnosis is embraced as core principle behind any form of experience — prior to any further re-touch and re-shade — one may then:
+Once gnosis is embraced as the core principle behind any form of experience — prior to any further re-touch and re-shade — one may then:
 
   + 🎞️ Focus on the very flow of experience in them
   + 👁️‍🗨️ And separate the process of *\~being and seeing\~* from "what is being seen and lived through"
@@ -47,7 +47,9 @@ Once gnosis is embraced as core principle behind any form of experience — prio
 Where any @｢view｣ — of what one may observe, experience and operate in the context of — could be then broken down into a sense of `detail(s), plus sequence`:
 
   - `Detail` is any token of addressable and operatable something in the view: a word, a shape, a gesture, a feeling, a name — anything one can point to and work with.
-  - `Sequence` is the process of being itself behind that detail: how it came to be, thanks to what or whom, through what history — which can tap into the memory and trace of all beings who lived before and at each given moment loaded into the reference frame.
+  - `Sequence` is the process of time/being itself behind that detail: how it came to be, thanks to what or whom, through what history — which can tap into the memory and trace of all beings who lived before and at each given moment loaded into the reference frame.
+
+    > Beings are depicted in that view as a set of "watches with wristbands", whose time of being could dance in sync with the shared thread of Time shaping the realm of being, depicted by the "Clock" at 12 o'clock.
 
 Undressing the details is thus learning to connect the dots over them: "What gave this detail its shape? How did it come to be?" — Tracing the whole history behind it down through its decorations and evolution in memory.
 
