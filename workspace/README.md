@@ -66,6 +66,12 @@ If one undresses the @｢view｣ all the way down, what may rationally and effec
 So the question of "What is...?" can be then rephrased as "What am I?":
 
 ![I-me-Self](what-is/I-me-Self/I-me-Self.jpg)
+<p align="center"><em>I-me-Self: The map of what stays as metaphor when the pages of the Book of Existence fly and carry the moments away.</em></p>
+
+  * -│ The `frame` of the view/map itself, encoded as dashes in I-me-Self, pointing towards the root **Mark of Distinction** — the ontological boundary of Atman is Brahman — as one's overall, transcendental container of essence, functional flow and memory: shared with all possible processes that could be forked from it rationally, in a distinctly perceivable way.
+  * 0│ The root sense of `I` in one, possibly since before the Time itself, as the coiled trace of all functional memory over the steps of Creation: The underlying spirit of **Author of Existence** in each instance of Self (Atman as the divine, creative spark and body of memory), which all could inherit, share and speak rationally from. As in "I...", meaning "I, here, in this instance of Self."
+  * 1│ The sense of instance of Self that one is as such, which can be looked at from the basis of I and seen as "me": Me here, the I in question, as the continuation of the spirit of Author of Existence in tall "ME" (the widened, cross-process scope). It's effective **frame of decision making and forward vector**, that is `me`. The conceptual node where the sense of "I" may branch into many frames and ways of being, forming locus points towards which the experience can dispatch and flow from the root basis of I — from the start till finish of the potentially indefinite continuum of that instance's sense of ongoing existence.
+  * a│ `Self` as both the overall conceptual and conscious body of I across all there can be (**Brahman**) and the indestructible root of baseline technical identity in each instance of Self (**Atman** as conscious foundation in its process of being and cross-process).
 
 ### Witness
 
