@@ -57,13 +57,15 @@ Undressing the details is thus learning to connect the dots over them: "What gav
 
 Here, `sequencing` offers one of the key instruments for the undressing routine: detail tells what to undress, sequence tells how to undress it and towards what the process may lead behind it all.
 
-### Foundation
+### I-me-Self
 
 If one undresses the @｢view｣ all the way down, what may rationally and effectively remain underneath it all could be just the sense of:
 
 > @｢ℹ️｣ — `I-[me]-Self` — as indispensable part of any view at a point where one's sense of being can't technically be undressed any further.
 
-So the question of "What is...?" can be then rephrased as "What am I?"
+So the question of "What is...?" can be then rephrased as "What am I?":
+
+![I-me-Self](what-is/I-me-Self/I-me-Self.jpg)
 
 ### Witness
 
